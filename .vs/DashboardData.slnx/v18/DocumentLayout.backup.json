@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|c:\\users\\hp-pc\\desktop\\gl\\g2\\s2\\.net\\tp3\\dashboarddata\\dashboarddata\\components\\pages\\mydashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|solutionrelative:dashboarddata\\components\\pages\\mydashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|c:\\users\\hp-pc\\desktop\\gl\\g2\\s2\\.net\\tp3\\dashboarddata\\dashboarddata\\components\\pages\\addsensor.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|solutionrelative:dashboarddata\\components\\pages\\addsensor.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|c:\\users\\hp-pc\\desktop\\gl\\g2\\s2\\.net\\tp3\\dashboarddata\\dashboarddata\\models\\sensordata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|solutionrelative:dashboarddata\\models\\sensordata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|c:\\users\\hp-pc\\desktop\\gl\\g2\\s2\\.net\\tp3\\dashboarddata\\dashboarddata\\models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|solutionrelative:dashboarddata\\models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|c:\\users\\hp-pc\\desktop\\gl\\g2\\s2\\.net\\tp3\\dashboarddata\\dashboarddata\\services\\sensorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|solutionrelative:dashboarddata\\services\\sensorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|c:\\users\\hp-pc\\desktop\\gl\\g2\\s2\\.net\\tp3\\dashboarddata\\dashboarddata\\models\\sensorvaluehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|solutionrelative:dashboarddata\\models\\sensorvaluehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|c:\\users\\hp-pc\\desktop\\gl\\g2\\s2\\.net\\tp3\\dashboarddata\\dashboarddata\\components\\pages\\editsensor.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92FCB857-C546-A2E6-190B-EC39407BE188}|DashboardData\\DashboardData.csproj|solutionrelative:dashboarddata\\components\\pages\\editsensor.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddSensor.razor",
+              "DocumentMoniker": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Components\\Pages\\AddSensor.razor",
+              "RelativeDocumentMoniker": "DashboardData\\Components\\Pages\\AddSensor.razor",
+              "ToolTip": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Components\\Pages\\AddSensor.razor",
+              "RelativeToolTip": "DashboardData\\Components\\Pages\\AddSensor.razor",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T22:25:35.042Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Models\\Location.cs",
+              "RelativeDocumentMoniker": "DashboardData\\Models\\Location.cs",
+              "ToolTip": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Models\\Location.cs",
+              "RelativeToolTip": "DashboardData\\Models\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T22:30:02.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SensorData.cs",
+              "DocumentMoniker": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Models\\SensorData.cs",
+              "RelativeDocumentMoniker": "DashboardData\\Models\\SensorData.cs",
+              "ToolTip": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Models\\SensorData.cs",
+              "RelativeToolTip": "DashboardData\\Models\\SensorData.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T22:20:13.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyDashboard.razor",
+              "DocumentMoniker": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Components\\Pages\\MyDashboard.razor",
+              "RelativeDocumentMoniker": "DashboardData\\Components\\Pages\\MyDashboard.razor",
+              "ToolTip": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Components\\Pages\\MyDashboard.razor",
+              "RelativeToolTip": "DashboardData\\Components\\Pages\\MyDashboard.razor",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAwI8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T22:14:23.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditSensor.razor",
+              "DocumentMoniker": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Components\\Pages\\EditSensor.razor",
+              "RelativeDocumentMoniker": "DashboardData\\Components\\Pages\\EditSensor.razor",
+              "ToolTip": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Components\\Pages\\EditSensor.razor",
+              "RelativeToolTip": "DashboardData\\Components\\Pages\\EditSensor.razor",
+              "ViewState": "AgIAACkAAAAAAAAAAAAmwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T22:12:41.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SensorService.cs",
+              "DocumentMoniker": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Services\\SensorService.cs",
+              "RelativeDocumentMoniker": "DashboardData\\Services\\SensorService.cs",
+              "ToolTip": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Services\\SensorService.cs",
+              "RelativeToolTip": "DashboardData\\Services\\SensorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T16:11:51.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SensorValueHistory.cs",
+              "DocumentMoniker": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Models\\SensorValueHistory.cs",
+              "RelativeDocumentMoniker": "DashboardData\\Models\\SensorValueHistory.cs",
+              "ToolTip": "C:\\Users\\HP-PC\\Desktop\\GL\\G2\\s2\\.net\\TP3\\DashboardData\\DashboardData\\Models\\SensorValueHistory.cs",
+              "RelativeToolTip": "DashboardData\\Models\\SensorValueHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:52:27.207Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
